@@ -1,0 +1,731 @@
+---
+title: "A Concise History of Mathematics — Index (pp. 219–228)"
+author: "Dirk J. Struik"
+source: "Transcrição integral do PDF enviado pelo usuário (12 páginas escaneadas; pp. 219–228 do livro e duas páginas em branco)"
+---
+
+<!-- Nota de transcrição: índice transcrito na íntegra no idioma original (inglês). O índice impresso em duas colunas foi transcrito coluna da esquerda e depois a da direita, um verbete por linha, mantendo a ordem alfabética. Marcadores <!-- PDF page N | book page M --> indicam o início de cada página; páginas em branco aparecem com book page —. Imagens não foram embutidas; se houvesse, no lugar delas haveria apenas uma descrição em português, no formato > **[Descrição da imagem: ...]**, com a legenda original transcrita. -->
+
+<!-- PDF page 1 | book page 219 -->
+
+# *Index*
+
+- Abacus, 81
+- Abbott, Edwin A., 210
+- Abel, Niels Henrik (1802–1829), 133, 151, 154, 155, 157, 158, 197, 212, 213
+- Abū Kāmil (*c.* 850–930), 73, 80
+- Abū-l-Wafa (940–997/8), 70
+- Académie des Sciences, 101, 102
+- Académie Française, 102
+- Achaemenids, 39
+- *Achilles*, 43, 112
+- Ackermann, Wilhelm (1896–1962), 202
+- Adélard of Bath (*fl.* 1120), 79
+- Agnesi, M. G. (1718–1799), 186
+- Ahrens, W., 199
+- Aiken, Howard H., 216
+- Akbar (1542–1605), 66
+- Albategnius = Al-Battānī (*c.* 850–929), 70
+- Alberti, Leone Battista (1404–1472), 84, 94
+- Albertus Magnus (*c.* 1208–1280), 91
+- Alcuin (735–804), 66, 78
+- Aleksandrov, Paul S., 211
+- Alexander, James Waddell (1888–1971), 199, 214
+- Alexander the Great (356–323 B.C.), 47
+- Al-Fazārī (d. *c.* 800), 67
+- Alfonsine tables, 73
+- *Algorithmus* = algorithm, 68, 81
+- Alhazen = Al Haitham (*c.* 965–1039), 72, 73
+- *al-jabr* = algebra, 68, 69, 81
+- Al-Karkhī = Al Karajī (d. *c.* 1029), 70, 73
+- Al-Kāshī (d. *c.* 1430), 72
+- Al-Khwārizmī (*c.* 780–*c.* 850), 68, 69, 73, 80
+- *Almagest*, 57, 66, 69
+- Al-Ma’mūn (786–833), 68
+- Al-Mansūr (*c.* 710–775), 68
+- Al-Zarqālī = Arzachel (*c.* 1029–1087), 73
+- Ampère, André Marie (1775–1836), 149
+- Anthoniszoon, Adriaen (*c.* 1543–1620), 73
+- Antonines (86–180), 56
+- *apagoge*, 40
+- Apollonius (*c.* 262–*c.* 190 B.C.), 48, 51, 54, 69, 83, 96, 99, 102, 108
+- Aquinas, St. Thomas (*c.* 1225–1274), 81–82
+- Arago, François (1786–1855), 136
+- Archibald, Raymond Claire (1875–1955), 206
+- Archimedes (*c.* 287–212 B.C.), 2, 44, 46, 48, 50–53, 55, 58–61, 69, 73, 83, 93–95, 100, 102, 118, 130
+- Archytas (*fl.* *c.* 400–*c.* 360 B.C.), 41, 44
+- Aristarchus (*fl.* 280–260 B.C.), 55
+- Aristotle (384–322 B.C.), 41–44, 67, 81, 96, 176
+- *arithmos*, 60
+- Aronhold, Siegfried Heinrich (1819–1884), 173, 176
+- *Arrow*, 43
+- Artin, Emil (1898–1962), 194, 200, 215
+- Āryabhata (d. 476), 66
+- Arzachel. *See* Al-Zarqālī.
+- Aśoka (273–232 B.C.), 31
+- At-Tusi. *See* Naṣīr al-dīn.
+- Augustine, St. (354–430), 81, 162
+- Babbage, Charles (1792–1871), 171, 215
+- Bacon, Francis (1561–1626), 95
+- Baire, Louis-René (1874–1932), 195, 210
+- Bakshālī manuscript, 67
+- Balzac, Honoré de (1799–1850), 152
+- Banach, Stefan (1892–1945), 195, 197, 211, 212
+- Barrow, Isaac (1630–1677), 100, 106, 111
+- Bartels, J. M., 170
+- Bayes, Thomas (d. 1763), 136
+- Beethoven, Ludwig van (1770–1827), 142
+
+<!-- PDF page 2 | book page 220 -->
+
+- Beltrami, Eugenio (1835–1900), 177, 184, 204
+- Berkeley, George (1685–1753), 43, 100, 108, 112, 126, 130
+- Bernays, Paul, 202, 203, 207
+- Bernoulli, Daniel (1700–1782), 117, 119, 128, 129, 142, 150
+- Bernoulli, Jakob (1654–1705), 111, 112, 117–120, 127, 137, 142, 150
+- Bernoulli, Jakob (II), 119
+- Bernoulli, Johann (1667–1748), 111, 112, 117–120, 127, 137, 142
+- Bernoulli, Johann (II), 119
+- Bernoulli, Johann (III), 119
+- Bernoulli, Nikolaus (1623–1708), 119
+- Bernoulli, Nikolaus (1662–1716), 119
+- Bernoulli, Nikolaus (I) (1687–1759), 119, 128
+- Bernoulli, Nikolaus (II) (1695–1726), 119
+- Bernstein, Felix, 207
+- Bernstein, Serge (1880–1968), 211
+- Berzolari, L., 200
+- Besikovitch, A. E., 209
+- Betti, Enrico (1823–1892), 183, 196, 199
+- Bhāskara (1114–*c.* 1185), 66
+- Bianchi, Luigi (1856–1928), 184
+- Biot, Jean-Baptiste (1774–1862), 147
+- Birkhoff, Garrett, 214
+- Birkhoff, George David (1884–1944), 199, 212, 214, 215
+- Bôcher, Maxime, 214
+- Boethius, A. M. S. (*c.* 480–524/5), 77–79, 82
+- Bohr, Harald (1887–1951), 213
+- Boltzman, 192
+- Bolyai, Farkas (1775–1856), 169, 170
+- Bolyai, Janos (1802–1860), 167, 169, 170, 178, 184
+- Bolzano, Bernard (1781–1848), 82, 151
+- Bombelli, Raffael (1526–*after* 1572), 85, 154
+- Boole, George (1815–1864), 176, 190, 203, 204, 215
+- Borel, Félix-Edouard-Justin-Emile (1871–1956), 191, 194, 195, 197, 198, 201, 206, 208
+- Born, Max (1882–1970), 207
+- Bosmans, Henri (1852–1948), 101
+- Bossuet, Charles, 137
+- Bourbaki, 209
+- Bowditch, Nathaniel (1779–1838), 135, 171, 176
+- Boyle, Robert (1627–1691), 108
+- Brachistochrone, 119
+- Bradwardine, Thomas (*c.* 1290–1349), 82
+- Brahe, Tycho (1546–1601), 86, 94
+- Brahmagupta (*fl.* 625), 66
+- Brāhmī numerals, 31
+- Brauer, Richard, 200
+- Briggs, Henry (1561–1631), 89
+- Brill, A., 212
+- Brioschi, Francesco (1824–1897), 183, 184
+- Brouwer, Luitzen Egbertus Jan (1881–1966), 199, 202, 213
+- Brunelleschi, 84
+- Bruns, Heinrich (1848–1919), 156
+- Bubnov, N., 68
+- Buffon, Comte de (1707–1783), 129
+- Burali Forti, Cesare (1861–1931), 163
+- Bush, Vannevar (1890–1974), 215
+- Cajori, Florian (1859–1930), 199
+- Cantor, Georg (1845–1918), 82, 142, 151, 161–63, 190, 191, 194, 195, 199, 201, 203, 207
+- Cantor, Moritz (1829–1920), 137, 180
+- Carathéodory, Constantin (1873–1950), 208
+- Cardano, Hieronimo (1501–1576), 85, 86
+- Carleman, T., 213
+- Carnap, Rudolf, 213
+- Carnot, Lazare (1753–1823), 134, 135, 146
+- Cartan, Elie (1869–1951), 175, 180, 204, 208, 212
+- Casorati, Felice (1835–1890), 183
+- Cassini, Jacques (1677–1756), 127
+- Cassini, Jean Dominique (1625–1712), 127
+- Castelnuovo, Guido, 206, 212
+- Catherine II, the Great (1729–1796), 117, 120
+- Cauchy, Augustin Louis (1789–1857), 142, 149–53, 155, 158, 180
+- Cavalieri, Bonaventura (1598–1647), 82, 94, 95, 99–101, 106
+- Cayley, Arthur (1821–1895), 142, 166, 171–73, 176–78, 183, 184
+- Čebyšev (Chebyshev), Pafnuti Lvovich (1821–1894), 198, 210, 211
+- Charlemagne (742–814), 78
+- Chasles, Michel (1793–1880), 166, 167, 212
+
+<!-- PDF page 3 | book page 221 -->
+
+- Châtelet, Marquise du (1706–1749), 127, 186
+- Chebyshev, Pafnuti Lvovich. *See* Čebyšev, Pafnuti Lvovich.
+- Chin Chiu-shao (13th century), 74
+- Christoffel, Elwin Bruno (1829–1900), 184, 204
+- Chu Shih-chieh (*c.* 1300), 74
+- Clairaut, Alexis Claude (1713–1765), 117, 128, 130, 135, 136, 156
+- Clebsch, Alfred (1833–1872), 173, 176–78, 183, 184
+- Clifford, William Kingdon (1845–1879), 173, 175, 176
+- *Codex Vigilanus*, 80
+- Commandino, Federigo (1509–1575), 94
+- Complex numbers, 85, 120, 143, 151, 175, 176
+- *computus*, 78
+- Condorcet, Marquis de (1743–1794), 129
+- Coolen Ludolph van (1540–1610), 88
+- Coolidge, Julian Lowell (1873–1954), 54, 201, 203
+- Copernicus, Nicolaus (1473–1543), 84, 86, 94
+- Coriolis, G. (1792–1843), 149
+- Cornforth, M., 213
+- Cossists, 88
+- Courant, Richard (1888–1972), 200, 207, 208, 215
+- Cramer, Gabriel (1704–1752), 130, 155
+- Crelle, August Leopold (1780–1855), 154, 183, 191
+- Cremona, Luigi (1830–1903), 183, 184
+- Curie, Marie (1867–1934), 208
+- Curie, Pierre (1859–1906), 208
+- Cyril, St. (d. 444), 59
+- Cycloid, 100, 102, 111, 119
+- D’Alembert, Jean Le Rond (1717–1783), 117, 119, 124–26, 128, 129, 131, 133–36, 142, 150, 151, 158
+- Darboux, Gaston (1842–1917), 180, 181, 184, 189, 204, 206
+- De Broglie, Louis, 208
+- Decimal fractions, 72, 74, 89
+- Decimal system, 22, 32, 61, 67, 68. *See also* Hindu-Arabic numerals.
+- Decker, Ezechiel de (*c.* 1630), 89
+- Dedekind, Richard (1831–1916), 46, 161, 162, 200
+- Dehn, Max, 194, 203
+- De la Vallée Poussin, Charles. *See* Poussin, Charles de la Vallée.
+- *Delian* problem, 40
+- Democritus (*c.* 460–370 B.C.), 41, 46, 47
+- De Moivre, Abraham (1667–1754), 129, 130
+- De Morgan, Augustus (1806–1871), 128, 176
+- Denjoy, Arnaud, 195
+- Desargues, Gerard (1593–1662), 101, 102, 106, 147
+- Descartes, René (1596–1650), 1, 54, 82, 88, 95–101, 106, 113, 121, 127
+- Dettonville, A., 100
+- DeVries, 212
+- De Witt, Johan (1625–1672), 99, 103
+- *Dichotomy*, 43
+- Dickson, Leonard E., 199, 214
+- Diderot, Denis (1713–1784), 128
+- Dini, Ulisse (1845–1918), 194, 196
+- Diophantus (*fl.* *c.* 250), 1, 57–59, 66, 70, 88, 102, 103
+- Dirac, Paul Adrien Maurice, 209
+- Dirichlet, Peter Gustav Lejeune (1805–1859), 145, 150, 157, 158, 180, 207
+- Donatello, 84
+- Dudeney, H. E., 199
+- Dupin, Charles (1784–1873), 147, 149
+- Duplication of the cube, 40
+- Dürer, Albrecht (1471–1528), 84
+- Ecole Polytechnique, 146, 147, 149
+- Eddington, A. S., 204
+- Eels, W. C., 10
+- Egorov, D. T., 210
+- Einstein, Albert (1879–1955), 127, 172, 204, 205, 208, 210, 214, 215
+- Elliptic functions, 155, 160
+- Emerson, Ralph Waldo (1803–1882), 2
+- Encyclopédie, 128
+- Eneström, Gustav (1852–1923), 120
+- Engel, Friedrich (1861–1941), 180
+- Enriques, Federigo (1871–1946), 212
+- Eratosthenes (*c.* 276–*c.* 196 B.C.), 46, 94
+- Erlanger program, 178
+- Euclid (*fl.* *c.* 300 B.C.), 1, 44–46, 48–50, 55–57, 59, 60, 69, 72, 80, 84, 102, 145, 146, 162, 167, 169, 170, 173
+- Eudoxus (*c.* 408–*c.* 355 B.C.), 44, 46, 48–50, 55, 151, 162
+
+<!-- PDF page 4 | book page 222 -->
+- Euler, Leonhard (1707–1783), 51, 83, 85, 99, 103, 117, 119–31, 133, 135–37, 142, 145, 150, 158, 160, 171, 183, 192, 199, 208, 213
+- Exhaustion method, 46
+- Fedorov, E. S. von, 193
+- Fehr, H., 206
+- Fejér, Lipot (1880–1959), 213
+- Fermat, Pierre (1601–1665), 2, 99–103, 113, 127, 129, 193
+- Fermi, Enrico (1901–1954), 212
+- Ferrari, Ludovico (1522–1565), 85
+- Ferro, Scipio Del (*c.* 1465–1526), 83–85
+- Fibonacci. *See* Leonardo of Pisa.
+- Firdawsī (*c.* 941–1020), 68
+- Fischer, Ernst (1875–1954), 197, 213
+- FitzGerald, Edward (1809–1883), 70
+- Flexner, Abraham, 214
+- Fluxions, 107–08, 125, 126
+- Föppl, A., 205
+- Fourier, Joseph (1768–1830), 129, 141, 149, 150, 157, 158, 209, 210
+- Fowler, R. H., 209
+- Fraenkel, Adolf, 201, 202
+- Francesca, Piero della (*c.* 1414–1492), 84
+- Frank, Eva, 39, 41
+- Fréchet, René Maurice (1878–1973), 195, 196, 208, 210
+- Frederick the Great (1712–1786), 117, 120, 127, 133
+- Fredholm, Erik Ivar (1866–1927), 197
+- Frege, Gottlob (1848–1925), 176, 200, 203
+- Frenet-Serret, Joseph-Alfred (1819–1885), 180
+- Fresnel, Augustin (1788–1827), 149
+- Freudenthal, Hans, 213
+- Frobenius, Georg (1848–1917), 161, 175, 214
+- Galilei, Galileo (1564–1642), 94, 95, 113
+- Galois, Evariste (1811–1832), 133, 148, 153–55, 177, 180, 200
+- Gardner, Martin, 199
+- Gauss, Carl Friedrich (1777–1855), 1, 120, 124, 137, 142–46, 150, 151, 153, 154, 157, 161, 167, 169, 170, 172, 175, 178, 180, 181, 183, 191, 195, 198
+- Gelfond, Alexander Osipovič (1906–1968), 194
+- Generating function, 136
+- Gerbert (*c.* 940–1003), 79
+- Gergonne, Joseph Diaz (1771–1859), 155, 164
+- Germain, Sophie (1776–1831), 186
+- Gherardo of Cremona (*fl.* 1175), 79
+- Gibbs, Josiah Willard (1839–1903), 172, 175, 177, 205
+- Girard, Albert (*c.* 1590–1623), 142
+- *gobâr* system, 67, 68
+- Gödel, Kurt, 201, 202, 213
+- Goethe, Johann Wolfgang von (1749–1832), 142
+- Goldbach, Christian (1690–1764), 192, 209
+- Gordan, Paul (1837–1912), 176, 177, 193, 200, 208, 214
+- Goursat, Edouard (1850–1936), 181
+- Grace, J. H., 214
+- Grandi, Guido (1671–1742), 125
+- Grassmann, Hermann (1809–1877), 170, 171, 175, 177, 178, 203, 205
+- Green, George (1793–1841), 135, 145, 171, 172, 197
+- Gregorian calendar, 70
+- Gregory, James (1638–1675), 67, 112, 138
+- Grimm, Jakob (1785–1863), 11
+- Guldin, Paul (1577–1643), 94, 100
+- Hachette, Jean Nicolas Pierre (1769–1834), 147
+- Hadamard, Jacques (1865–1963), 180, 189, 196, 197, 201, 205, 208
+- Hahn, Hans (1879–1934), 213
+- Halley, Edmund (1656–1742), 103, 126
+- Hambidge, Jay, 212
+- Hamilton, William (1788–1856), 156
+- Hamilton, William Rowan (1805–1865), 127, 135, 156, 157, 161, 171, 173–75, 177, 180, 203, 205
+- Hammurabi (*fl.* *c.* 2100 B.C.), 27, 42
+- Han dynasty (207 B.C.–A.D. 220), 56, 73
+- Hardy, Godfrey Harold (1877–1947), 164, 205, 209–11
+- *harpedonaptai*, 11, 26
+- Harriot, Thomas, 88
+- Hārūn al-Rashīd (763 or 766–809), 68
+- Hausdorff, Felix (1868–1942), 191, 196, 199
+- Heath, Thomas Little (1861–1940), 39
+- Heaviside, Oliver (1850–1925), 175, 189, 205
+
+<!-- PDF page 5 | book page 223 -->
+- Hegel, Georg Wilhelm Friedrich (1770–1831), 142
+- Heine, Heinrich Eduard (1821–1881), 195
+- Heisenberg, Werner Karl (1901–1976), 207
+- Hellenism, 47–55
+- Helmholtz, Hermann von (1821–1894), 172, 178
+- Hensel, Kurt, 200
+- Herglotz, Gustave, 207
+- Hermite, Charles (1822–1901), 177, 180, 181, 192, 196, 212
+- Heron (*c.* A.D. 75), 57, 58, 60, 61, 93, 94
+- Herschel, John Frederick William (1792–1871), 171
+- Hesse, Otto (1811–1874), 176
+- Heyting, Arend, 202
+- Hiero II (*c.* 307–216 B.C.), 50
+- Hilbert, David (1862–1943), 145, 157, 161, 176–78, 180, 184, 185, 189, 191–94, 196–203, 205–08, 210, 211, 214, 215
+- Hinčin, A. J. (1894–1959), 211
+- Hindu-Arabic numerals, 56, 67, 68, 80, 81, 84, 88, 89, 90. *See also* Decimal system.
+- Hinton, C. H., 204
+- Hinton, Mary Ellen Boole, 204
+- Hipparchus (*c.* 180–*c.* 125 B.C.), 55
+- Hippocrates of Chios (*fl.* *c.* 440 B.C.), 39, 40
+- Hippocrates of Cos, 39
+- Hollerith, Herman, 215
+- Holmboe, B., 154
+- Homer, 37
+- Horace (65–8 B.C.), 2
+- Horner, William George (1786–1837), 72, 74
+- Hospital, L'. *See* L'Hospital.
+- Hudde, Johannes (1633–1704), 100
+- Hulagu (1217–1265), 72
+- Hurewicz, V., 215
+- Hurwitz, Adolf, 190, 213
+- Huygens, Christiaan (1629–1695), 100–04, 111, 113, 118, 119, 129
+- Hydrodynamics, 119
+- Hypatia (*c.* 370–415), 59, 186
+- *I-ching (Yi-jing)*, 32
+- Imaginary numbers, 85, 86. *See also* Complex numbers.
+- Indivisibles, 82, 95
+- Induction, complete, 106
+- Irrational, 42, 46, 49, 72, 161, 162
+- Isochrone, 118
+- Isoperimetric, 118, 165
+- Jacobi, Carl Gustav Jacob (1804–1851), 2, 141, 146, 153–57, 160, 173, 181, 191
+- Jacquard, Joseph-Marie, 215
+- Jaina, 32
+- Jones, William, 51
+- Jordan, Camille (1838–1922), 153, 177, 181, 194, 195, 199
+- Julia, Gaston, 208
+- Juškevič (Youschkevitch), A. P., 125
+- Justinian (483–565), 60
+- Kagan, Venyamin Fedorovič (1869–1953), 211
+- Kant, Immanuel (1724–1804), 135, 142, 170
+- Kapteyn, J. C., 212
+- Karpinski, Louis Charles (1878–1956), 69, 80
+- Kawaguchi, A., 213
+- Kelvin, Lord = William Thomson (1824–1907), 172
+- Kennelly, Arthur, 189
+- Kepler, Johann (1571–1630), 47, 86, 88, 94, 95, 106, 215
+- Khayyam, Omar (*c.* 1050–1130), 70–72
+- Kidinnu = Kidenas (3rd or 2nd century B.C.?), 57
+- Kingsley, Charles (1819–1875), 59
+- Kintchin, A. J. *See* Hinčin, A. J.
+- Kirchhoff, Gustav Robert (1824–1887), 172
+- Klein, Felix (1849–1925), 2, 142, 145, 153, 171, 173, 175, 177–81, 183, 184, 189, 190, 192, 205–08, 210, 212
+- Kluyver, J. C., 212
+- Koebe, Paul, 198
+- Kolmogorov, Andrei Nikolaevich (1903– ), 210, 211
+- König, Samuel (1712–1757), 127
+- Korteweg, D. J., 212, 213
+- Kronecker, Leopold (1823–1891), 161–63, 198
+- Kummer, Ernst Eduard (1810–1893), 103, 161, 176
+- Kuratowski, Kazimierz, 211
+- Kyeser, Konrad (*fl.* 1405), 94
+
+<!-- PDF page 6 | book page 224 -->
+- Lacroix, Sylvestre-François (1765–1843), 147, 171
+- Lagrange, Joseph-Louis (1736–1813), 117, 120, 126, 127, 132–37, 142, 146, 149–55, 160, 177
+- Lalande, J. J. de, 137
+- Lambert, Johann Heinrich (1728–1777), 1, 117, 167, 180
+- Lamé, Gabriel (1795–1871), 177
+- Landau, Edmund (1877–1938) 205, 207, 208
+- Langevin, Paul, 208
+- Laplace, Pierre-Simon (1749–1827), 117, 120, 124, 128, 129, 132, 135–37, 142, 146, 150, 152, 153, 156, 171, 177, 197, 210
+- Laurent, P. M. H. (1813–1854), 151
+- Lebesgue, Henri (1875–1941), 158, 163, 191, 192, 195–97, 210
+- Lefschetz, Solomon (1884–1972), 199, 214
+- Legendre, Adrien-Marie (1752–1833), 136, 141, 143–46, 154, 167, 198, 203
+- Leibniz, Gottfried Wilhelm (1646–1716), 67, 85, 88, 96, 100, 102, 106, 108–13, 117–19, 138, 142, 171, 173, 175, 215
+- Leonardo da Vinci (1452–1519), 84, 94
+- Leonardo of Pisa = Fibonacci (*c.* 1180–*c.* 1250), 73, 80, 83
+- Leucippus (*fl.* *c.* 500 B.C.), 41
+- Levi-Civita, Tullio (1873–1941), 184, 204, 212
+- Levy, Paul, 208
+- L'Hospital, Guillaume-François-Antoine, Marquis de (1661–1704), 99, 112
+- *Liber Abaci*, 80, 81
+- Lie, Marius Sophus (1842–1899), 153, 177–80, 204
+- *Lilāvati*, 66
+- Lincei, Accademia dei, 101
+- Lindemann, Ferdinand (1852–1939), 177, 192
+- *lingua universalis*, 111
+- Liouville, Joseph (1809–1882), 153, 180, 191, 197, 208
+- Lipschitz, Rudolf (1832–1903), 184, 204
+- Listing, Johann Benedikt (1808–1882), 158
+- Littlewood, John Edensor (1885–1977), 205, 209–11
+- Liu Hui (*fl.* *c.* A.D. 260), 73
+- Ljapunov, A. M., 200
+- Ljusternik, P. A., 211
+- Lobačevskiĭ (Lobachevsky), Nikolai Ivanovič (1793–1856), 167, 169, 170, 210, 211
+- Logarithmic spiral, 118
+- Logarithms, 89, 124
+- *logistica speciosa*, 88
+- logistics, 60, 61
+- *logos*, 41
+- Lorentz, Hendrik Antoon (1853–1928), 172, 212
+- Louis XV (1710–1774), 117
+- Louis XVI (1754–1793), 117
+- *lo-shu*, 32
+- Lovelace, Lady Ann, 215
+- Lucas, F. E. A., 199
+- *lunulae*, 39
+- Luria, S., 46
+- Luzin, Nikolai Nikolaevich (1883–1950), 195, 210, 211
+- Maclaurin, Colin (1698–1746), 130
+- Magic square, 32
+- Mahāvīrā (*fl.* A.D. 850), 66
+- Malus, Etienne (1775–1812), 149
+- Mann, Thomas (1875–1955), 201
+- Mannoury, G., 213
+- Marco Polo (*c.* 1254–*c.* 1324), 74, 80
+- Markov, Andrei Andreevich (1856–1922), 210
+- Marx, Karl (1818–1883), 125
+- Masaccio, 84
+- Massau, Junius (of Ghent), 193
+- Matrices, 33, 74, 155
+- Maupertuis, Pierre Louis Moreau de (1698–1759), 117, 127, 128, 156
+- Maurice of Orange (1567–1625), 96
+- Maxwell, James Clerk (1831–1879), 172, 205
+- *Mécanique analytique*, 133, 134, 149
+- *Mécanique céleste*, 135, 153, 171
+- Medici account books, 81
+- Menelaus (*fl.* *c.* A.D. 100), 57
+- Méré, George Brossin, Chevalier de (1610–1685), 103
+- Mersenne, Marin (1588–1648), 101, 103
+- Mikami, Yoshio (1875–1950), 32, 155
+- Miller, Georg Abram (1863–1951), 11
+- Minkowski, Hermann (1864–1909), 189, 192, 194, 200, 205, 207, 210, 213
+- Mises, Richard von, 215
+
+<!-- PDF page 7 | book page 225 -->
+- Möbius, August Ferdinand (1790–1868), 164, 165, 199
+- Monge, Gaspard (1746–1818), 135, 143, 146–49, 166, 178, 195, 204
+- Montucla, Jean-Etienne (1725–1799), 132, 137
+- Moore, Clarence L. E., 198
+- Moore, Eliakim Hastings (1862–1932), 198, 199, 214
+- Moore, Robert Lee (1882–1974), 198, 199
+- More, Louis Trenchard, 107
+- Morley, Frank, 204
+- Morse, H. Marston, 214, 215
+- *Moscow Papyrus*, 22
+- Müller, Johannes = Regiomontanus (1436–1476), 83
+- Napier, John (1550–1617), 89
+- Napoleon I (1769–1821), 135, 141, 146, 149
+- Naṣīr al-dīn at Tusi = Nasir eddin (1201–1274), 72, 83, 167
+- Navier, Louis M. H. (1785–1836), 150
+- Needham, Joseph, 32, 155
+- Negative numbers, 33, 66
+- Neolithic, 9
+- Neper. *See* Napier.
+- Nesselman, G.H.F., 59
+- Neugebauer, Otto, 21, 215
+- Neumann, John von, 214
+- Newton, Isaac (1642–1727), 47, 100, 106–09, 111–13, 121, 126, 127, 129, 130, 134–36, 171, 195, 201
+- Nicomachus (*fl. c.* A.D. 100), 57, 77
+- Nieuwentȳt, Bernhard (1654–1718), 112
+- Niggli, P., 193
+- Nīlakantha (*fl. c.* 1500), 67
+- *Nine Chapters*, 32, 73, 74
+- Noether, Emmy (1882–1935), 200, 207, 208, 215
+- Noether, Max, 200, 212
+- Non-Euclidean geometry, 50, 72, 145, 167, 169–71, 173, 178, 184
+- Ocagne, Maurice d', 193, 206
+- Oresme, Nicole (*c.* 1323–1382), 82, 99
+- Osgood, William Fogg (1864–1943), 214
+- Ostrogradskiĭ, M. V. (1801–1861), 210
+- Otho, Valentin (*c.* 1550–1605), 86
+- Pacioli, Luca (1445–*c.* 1514), 84
+- Painlevé, Paul (1863–1933), 198
+- Paleolithic, 9
+- Pappus (*fl. c.* A.D. 320), 59, 96, 102
+- *Papyrus Rhind*, 21–25
+- Parmenides (*fl. c.* 500 B.C.), 42
+- *partitio numerorum*, 120
+- Pascal, Blaise (1623–1662), 74, 100, 101, 103–06, 111, 113, 129, 137, 167, 215
+- Pascal, Ernesto, 191
+- Pascal, Etienne (1588–1651), 103
+- Pascal triangle, 74, 106, 118
+- Pasch, Moritz (1843–1930), 184, 203
+- Pauli, Wolfgang (1900–1958), 207
+- Peacock, George (1791–1858), 171
+- Peano, Giuseppe (1858–1932), 190, 194–96, 199, 200, 203
+- Peirce, Benjamin (1809–1880), 175, 176
+- Peirce, Charles Sanders (1839–1914), 176
+- Pell, John (1611–1685), 51, 59
+- Pentalpha, 14
+- Pestalozzi, Johann Heinrich (1746–1827), 165
+- Peurbach, Georg (1423–1461), 83
+- Phillips, Henry Bayard, 47
+- Pi = π, 23, 29, 33, 50, 51, 66, 67, 72, 73, 88, 101, 129, 180
+- Piazzi, Giuseppe (1746–1826), 143
+- Picard, Emile (1856–1941), 181, 190, 197
+- Pincherle, S., 206
+- Pirenne, Henri (1862–1935), 78
+- Pitiscus, Bartholomäus (1561–1613), 86
+- Plato (429–348 B.C.), 44, 46, 47, 51, 56, 60, 81, 86, 96, 146, 162, 167
+- Platonic bodies, 49, 58, 178
+- Plato of Tivoli (*fl. c.* 1150), 79
+- Plücker, Julius (1801–1868), 164, 166, 171, 176, 177
+- Plutarch (*fl. c.* A.D. 50–100), 50
+- Poincaré, Henri (1854–1912), 177, 180–83, 192, 193, 197–99, 201, 208, 214
+- Poinsot, Louis (1777–1859), 149
+- Poisson, Siméon-Denis (1781–1840), 103, 129, 149, 150, 154, 156, 171
+- Polo. *See* Marco Polo.
+- Polya, G., 193, 215
+- Polybius, 50
+- Poncelet, Victor (1788–1867), 147, 149, 164–66, 173, 202
+- Pontrjagin, L. S., 211
+<!-- PDF page 8 | book page 226 -->
+- Poussin, Charles de la Vallée (1866–1962), 198, 205
+- Prandtl, Ludwig, 190, 207
+- Pringsheim, Alfred (1850–1941), 201
+- Proclus (*c.* 410–485), 59
+- Ptolemy = Claudius Ptolemeus (*c.* 85?–*c.* 165?), 55, 57, 69, 73, 83, 96, 102, 167
+- Pythagoras, (*c.* 580?–*c.*500? B.C.), 26, 28, 32, 41–43, 49, 60
+- Pythagoreans, 41, 42
+- Qin Jiushao (13th century), 74
+- *Quadratrix*, 40
+- Quadrature of the circle, 40. *See also* Pi = π.
+- *Quadrivium*, 41, 44, 78
+- Quipos, 16
+- Rademacher, Hans Adolph (1892–1969), 215
+- Ramanujan, Srinivara (1887–1920), 209
+- Raphael, 84
+- Rayleigh, John William Strutt, Lord (1842–1909), 172
+- Regiomontanus. *See* Müller, Johannes.
+- Reid, Constance, 210
+- Reid, Thomas, 167
+- Reye, Karl Theodor (1837–1919), 165
+- Reymond, Paul DuBoi, 194
+- Rheticus, Georg Joachim (1514–1576), 86
+- *Rhind Papyrus*. *See* *Papyrus Rhind*.
+- Rhind, A. Henry (1833–1863), 21
+- Ricci, Matteo (1552–1610), 74
+- Ricci-Curbastro, Gregorio (1853–1925), 184, 204, 205
+- Richelieu, Cardinal de (1585–1642), 102
+- Riemann, Bernhard (1826–1866), 124, 150, 151, 154, 157–60, 170, 171, 173, 175–78, 180, 181, 183, 184, 190, 192, 195, 197, 199, 200, 204, 212
+- Riesz, Frédéric (1880–1956), 197, 213
+- Robert of Chester (*fl. c.* 1150), 79
+- Roberval, Giles Personne de (1602–1675), 1
+- Romein, Jan, 191
+- Roomen, Adriaen van (1561–1615), 86
+- Rope-stretchers, 11, 26
+- Royal Society, 101
+- *Rubaiyat*, 70
+- Ruffini, Paolo (1765–1822), 133, 153, 154
+- Runge, Carl David Tolmé (1856–1927), 207
+- Russell, Bertrand (1872–1970), 163, 176, 190, 191, 199, 201, 203, 209
+- Rutherford, Ernest (1871–1937), 209
+- Saint-Venant, Barré de (1797–1886), 177
+- Saint-Vincent, Grégoire de (1584–1667), 46, 100, 112
+- Salmon, George (1819–1914), 172, 173
+- Santillana, Giorgio de, 212
+- Sassanians, 65, 67
+- Scheffers, Georg (1866–1945), 180
+- Schickard, Wilhelm, 215
+- Schlick, Moritz, 213
+- Schmidt, Erhard (1876–1959), 208
+- Schmidt, Otto, 200
+- Schoenfliesz, Arthur, 193
+- Scholasticism, 1, 81
+- Schoute, Pieter Hendrik, 203, 204, 212
+- Schouten, Jan Arnoldus, 204, 205, 213
+- Schröder, Ernst (1841–1902), 190
+- Schubert, Hermann (1848–1911), 167
+- Schur, Issai (1875–1941), 208
+- Schwarz, Hermann Amandus (1843–1921), 1
+- *scientia generalis*, 111
+- Sēbōkht, Severus (*c.* 650), 67
+- Segre, Corrado (1863–1924), 203
+- Seki Kōwa = Seki Takakusu (1642–1708), 155
+- Seleucids, 28, 29, 47, 48, 54
+- Serret, Joseph Alfred. *See* Frenet-Serret, Joseph Alfred.
+- Severi, Francesco, 212
+- Sexagesimal system, 26, 27, 33, 57, 61, 72
+- Shakespeare, William (1564–1616), 2
+- Shannon, Claude Elwood (1916– ), 215
+- Shih Huangdi (Shih Huang-ti) (*c.* 213 B.C.), 21
+- Siddhāntās, 66–69
+- Sierpiński, Waclaw (1882–1969), 191, 198, 211
+- *sinus*, 57, 69, 83
+- Skolem, Thoralf Albert (1887–1963), 201, 213
+- Smith, Adam (1723–1790), 10
+- Snellius, Willebrord (1580–1626), 111
+- Sombart, Werner (1863–1941), 82
+- Somerville, Mary (1780–1872), 186
+<!-- PDF page 9 | book page 227 -->
+- Song (Sung) dynasty (960–1279), 72, 74, 155
+- Speidell, John (*fl.* 1620), 89
+- Speiser, Andreas, 15, 212
+- Stäckel, Paul (1862–1919), 206
+- *Stadium*, 43
+- Staudt, Karl Christian von (1798–1867), 165
+- Steiner, Jakob (1796–1863), 142, 154, 164, 165, 203
+- Steinhaus, Hugo, 211, 212
+- Steinitz, Ernst (1871–1928), 200
+- Steinmetz, Charles P., 189
+- Stevin, Simon (1546–1620), 60, 88, 89, 94, 95, 142
+- Stieltjes, Thomas Joannes (1856–1894), 181, 196
+- Stirling, James (1692–1770), 129, 130
+- Stokes, George Gabriel (1819–1903), 172
+- Stone, Marshall Harvey (1903– ), 215
+- Stott, Alice Boole, 214
+- Study, Eduard (1862–1930), 167, 175, 203
+- Sturm, Jacques-Charles-François (1803–1855), 208
+- *Śulvasūtras*, 31, 32
+- Sundman, K. F., 194
+- Sung dynasty. *See* Song dynasty.
+- *śūnya*, 67
+- Swastika, 14
+- Swedenborg, Emanuel (1688–1772), 135
+- Sylvester II = Gerbert, 79
+- Sylvester, James Joseph (1814–1897), 74, 155, 172–74, 176
+- Szökafalvy-Nagy, B., 197
+- Tacquet, André (1612–1660), 82, 100
+- Tait, Peter Guthrie (1831–1901), 175
+- Takagi, Tejii, 213
+- Tamarkin, 215
+- Tang dynasty (618–906), 73
+- Tannery, Paul (1843–1904), 39, 43, 180
+- Tarski, Alfred (1902– ), 211
+- Tartaglia, Nicolo (*c.* 1500?–1557), 85, 94
+- Tauber, Alfred (1866–1942), 215
+- Tautochrone, 102, 119
+- Taylor, Brook (1685–1731), 119, 120, 130, 133, 138, 152, 197
+- Tennyson, Alfred (1809–1892), 33
+- Thales of Miletus (*c.* 626–*c.* 545 B.C.), 38
+- Theaetetus (*c.* 415?–368 B.C.), 44
+- Theodosius I (*c.* 346–395), 65
+- Thomas Aquinas, St. (*c.* 1225–1274), 81–82
+- Thomson, William. *See* Kelvin.
+- Thureau-Dangin, F., 21
+- Titchmarsh, E. C., 209
+- Toledan tables, 73
+- Torricelli, Evangelista (1608–1647), 94, 95, 100
+- Triangular numbers, 13, 14, 41
+- Trisection, 40
+- *Trivium*, 77
+- Tsu Ch'ung-Chih. *See* Zu Chung-zhi.
+- Turing, Alan M., 215
+- Uccello, 84
+- Urysohn, Paul S. (1898–1924), 211
+- Valerio, Luca (1552–1618), 94
+- Van Dantzig, D., 213
+- Van der Waals, J. D., 212
+- Van der Waerden, Bartel R. L., 200, 213
+- Vasari, Giorgio (1511–1574), 83
+- Veblen, Oswald (1880–1960), 199, 205, 206, 214
+- Veronese, Giuseppe, 203
+- Viète, François (1540–1603), 86–88, 99, 154
+- Vinogradov, I. M., 211
+- Vitruvius, 50
+- Vlacq, Adriaen (*c.* 1600–1667), 88
+- Voigt, Woldemar (1850–1919), 184, 204
+- Voltaire, François Marie Arouet (1694–1778), 127
+- Volterra, Vito (1860–1940), 183, 189, 190, 196, 197, 206, 211, 212
+- Voronoi, G. F., 205, 210, 211
+- Voynich, Ethel Boole, 204
+- Waerden, Bartel R. L. van der. *See* Van der Waerden, Bartel R. L.
+- Wallis, John (1616–1703), 72, 99–102, 106, 107
+- Wang Xiaotong (Wang Hsiao T'ung) (early 7th century A.D.), 73
+- Waring, Edward (1734–1798), 207, 209
+- Watson, G. N., 209
+- Weber, Heinrich (1842–1913), 161, 200
+- Weber, Wilhelm (1804–1891), 145
+
+<!-- PDF page 10 | book page 228 -->
+- Weierstrass, Karl (1815–1897), 151, 152, 158–62, 165, 173, 177, 180, 194, 195, 198, 211
+- Weil, André, 215
+- Wellstein, J., 200
+- Weyl, Hermann (1885–1955), 197, 202, 204, 207, 208, 212, 214, 215
+- Whitehead, Alfred North (1861–1947), 176, 190, 191, 203, 209
+- Whitehead, J. H. C., 205, 214
+- Whittaker, Edmund T., 209
+- Widmann, Johann, 88
+- Wiener, Norbert (1894–1964), 196, 214, 215
+- Willcocks, Sir William, 22
+- Wilson, E. B., 205
+- Witt, Johan de (1625–1672). *See* De Witt, Johan.
+- Wittgenstein, Ludwig (1889–1951), 213
+- Woepcke, F., 56, 68
+- Woodhouse, Robert (1773–1827), 171
+- Wright, Edward (1558–1615), 89
+- Yang Hui (*fl. c.* 1260), 74
+- *Yi-jing (I-ching)*, 32
+- Young, Alfred (1873–1940), 214
+- Young, Grace Chisholm, 210
+- Young, John W. (1879–1932), 214
+- Young, Lawrence, 210
+- Young, William Henry (1863–1942), 209
+- Yuan dynasty (1271–1368), 74
+- Zeno of Elea (*fl. c.* 450 B.C.), 42, 43, 112, 152
+- Zenodorus, 59
+- Zermelo, Ernst (1871–1953), 200, 201
+- Zero, 27, 67, 108, 112, 124–26
+- Zeta function, 120, 160
+- Zeuthen, Hieronymus Georg (1839–1920), 39, 67
+- Zhu Shijie (*c.* 1300), 74
+- Zu Chung-zhi (430–501), 73
+- Zuse, Konrad, 215
+
+<!-- PDF page 11 | book page — -->
+
+[Página em branco.]
+
+<!-- PDF page 12 | book page — -->
+
+[Página em branco.]
